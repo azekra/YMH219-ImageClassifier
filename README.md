@@ -4,12 +4,18 @@ ML.NET (`Microsoft.ML.Vision`) tabanlı, transfer öğrenme (Transfer Learning) 
 
 ## Ekran Görüntüleri
 
-sonuç
+Sonuç
 ![](images/result.png)
-ana ekran
+
+
+Ana ekran
 ![](images/mainn.png)
-klasör seç
+
+
+Klasör seç
 ![](images/select.png)
+
+
 csv olarak kaydet
 ![](images/savee.png)
 
@@ -71,6 +77,6 @@ Eğitim veri seti `Dataset/<KategoriAdı>/*` yapısında hazırlanır. Uygulama 
 
 ## Öğrenci Bilgileri
 
-- **Ad Soyad:** `[Adınız Soyadınız]`
-- **Öğrenci No:** `[Öğrenci Numaranız]`
-- **Ders:** YMH219
+- **Ad Soyad:** `[Enes Zukra]`
+- **Öğrenci No:** `[250541616]`
+- **Ders:** YMH219 Nesne Tabanlı Programlama
