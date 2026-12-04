@@ -2,6 +2,17 @@
 
 ML.NET (`Microsoft.ML.Vision`) tabanlı, transfer öğrenme (Transfer Learning) kullanan Windows Forms (WinForms) görüntü sınıflandırma uygulaması. Kullanıcı, kategori klasörlerinden oluşan bir veri seti ile kendi modelini eğitebilir, tekli veya toplu görüntü tahmini yapabilir ve sonuçları CSV/TXT formatında dışa aktarabilir.
 
+## Ekran Görüntüleri
+
+sonuç
+![](images/result.png)
+ana ekran
+![](images/mainn.png)
+klasör seç
+![](images/select.png)
+csv olarak kaydet
+![](images/savee.png)
+
 ---
 
 ## Kullanılan Teknolojiler ve NuGet Paketleri
@@ -47,14 +58,6 @@ Eğitim veri seti `Dataset/<KategoriAdı>/*` yapısında hazırlanır. Uygulama 
 - **Toplu Tahmin (Klasör):** `Toplu Tahmin (Klasör)` ile bir klasördeki tüm desteklenen görüntülerin asenkron (`Task.Run`) olarak sınıflandırılması.
 - **Sonuçları Kaydet:** Tekli veya toplu tahmin sonuçlarının `SaveFileDialog` aracılığıyla `.csv` veya `.txt` olarak dışa aktarılması.
 - **Otomatik Model Yükleme ve Hata Yönetimi:** Açılışta `Models/imageModel.zip` varsa otomatik yükleme; eksik model, bozuk/desteklenmeyen dosya durumlarında açıklayıcı Türkçe `MessageBox` uyarıları.
-
----
-
-## Ekran Görüntüleri
-
-![Ana Ekran ve Tekli Tahmin](docs/screenshots/screenshot_1.png)
-
-![Toplu Tahmin Sonuçları](docs/screenshots/screenshot_2.png)
 
 ---
 
